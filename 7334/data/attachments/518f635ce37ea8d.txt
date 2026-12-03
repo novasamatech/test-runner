@@ -1,0 +1,6 @@
+Connecting to  wss://kusama-people-rpc.polkadot.io
+⚠️ Can't connect by wss://kusama-people-rpc.polkadot.io, check it is available? 
+ Handshake status 429 Too Many Requests -+-+- {'date': 'Thu, 03 Dec 2026 15:09:39 GMT', 'content-type': 'text/plain', 'content-length': '45', 'connection': 'keep-alive', 'access-control-allow-origin': '*', 'access-control-expose-headers': '*', 'vary': 'origin, access-control-request-method, access-control-request-headers', 'cf-cache-status': 'DYNAMIC', 'strict-transport-security': 'max-age=31536000; includeSubDomains; preload', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=05VRTGauTTjT0SYoWdQ6sndLHSdDHUTxGlXwXxAc%2FmgpmAAa%2F1sngHptR3ErS8x0Qva4S7QGURooYElnI48sommf13OSqurtLNOXszYFvAfYYuzP9N4DwSqKFYhop%2BxforcP32pAVeQrHztDiNy%2F"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'server': 'cloudflare', 'cf-ray': 'a6437e604da39013-SEA'} -+-+- b'Too many connections. Please try again later.'
+Can't connect to wss://kusama-people-rpc.polkadot.io
+Connecting to  wss://ksm-rpc.stakeworld.io/people
+Connected to  wss://ksm-rpc.stakeworld.io/people
