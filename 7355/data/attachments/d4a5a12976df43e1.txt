@@ -1,0 +1,1 @@
+Connecting to  wss://hydration-rpc.n.dwellir.com
