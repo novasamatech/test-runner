@@ -1,0 +1,2 @@
+Connecting to  wss://altair.api.onfinality.io/public-ws
+Connecting to  wss://altair.api.onfinality.io/public-ws
