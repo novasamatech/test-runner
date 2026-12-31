@@ -1,0 +1,36 @@
+Connecting to  wss://eu-ws.unique.network/
+⚠️ Can't connect by wss://eu-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:50 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:20 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=159,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a72822ddfe2c5b40-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://eu-ws.unique.network/
+Connecting to  wss://us-ws.unique.network/
+⚠️ Can't connect by wss://us-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:50 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:20 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=157,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a72822e17aef7dd8-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://us-ws.unique.network/
+Connecting to  wss://asia-ws.unique.network/
+⚠️ Can't connect by wss://asia-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:51 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:21 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=162,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a72822e4cd7dd86b-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://asia-ws.unique.network/
+Connecting to  wss://eu-ws.unique.network/
+⚠️ Can't connect by wss://eu-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:56 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:26 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=166,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a72823081ffd5b40-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://eu-ws.unique.network/
+Connecting to  wss://us-ws.unique.network/
+⚠️ Can't connect by wss://us-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:57 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:27 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=167,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a728230c2b0f79fd-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://us-ws.unique.network/
+Connecting to  wss://asia-ws.unique.network/
+⚠️ Can't connect by wss://asia-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:07:58 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:28 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=153,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a728230f1c217dd8-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://asia-ws.unique.network/
+Connecting to  wss://eu-ws.unique.network/
+⚠️ Can't connect by wss://eu-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:08:03 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:33 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=166,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a72823322d5e5b40-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://eu-ws.unique.network/
+Connecting to  wss://us-ws.unique.network/
+⚠️ Can't connect by wss://us-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:08:04 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:34 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=170,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a7282335ef9d79fd-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://us-ws.unique.network/
+Connecting to  wss://asia-ws.unique.network/
+⚠️ Can't connect by wss://asia-ws.unique.network/, check it is available? 
+ Handshake status 521 <none> -+-+- {'date': 'Thu, 31 Dec 2026 09:08:04 GMT', 'content-type': 'text/plain; charset=UTF-8', 'content-length': '16', 'connection': 'keep-alive', 'set-cookie': 'cf_use_ob=0; Expires=Thu, 31 Dec 2026 09:08:34 GMT', 'cache-control': 'private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0', 'expires': 'Thu, 01 Jan 1970 00:00:01 GMT', 'referrer-policy': 'same-origin', 'server-timing': 'cfEdge;dur=159,cfOrigin;dur=0', 'x-frame-options': 'SAMEORIGIN', 'server': 'cloudflare', 'cf-ray': 'a7282339cc757dd8-SEA'} -+-+- b'error code: 521\n'
+Can't connect to wss://asia-ws.unique.network/
